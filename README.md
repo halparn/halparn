@@ -2,42 +2,56 @@
 
 # Alperen Özdemir
 
-**Software Engineer**
+**Software Engineer · Solutions Engineering**
 
-Building software. Solving problems. Staying curious.
+### From symptoms to root causes. From ideas to working systems.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ozdemiralperen/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alperen_Özdemir-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ozdemiralperen/)
 
 </div>
 
 ---
 
-### About
+### Beyond writing code
 
-I'm a software engineer based in Istanbul, interested in full-stack development, cloud technologies and intelligent automation.
+I work across the boundaries of application development, data and production systems.
 
-I enjoy understanding complex systems, solving real-world problems and building reliable, maintainable software.
+What interests me most is the space between **something not working** and **understanding exactly why** — tracing behavior across layers, finding the root cause and turning that knowledge into better software.
 
-### Technology & Tools
+| Build | Investigate | Improve |
+| :--- | :--- | :--- |
+| Web applications & APIs | Production debugging | Reliability & automation |
+| Full-stack development | SQL & data validation | Developer experience |
+| Cloud-based solutions | Logs & observability | Error handling & access control |
 
-| Area | Stack |
-| :--- | :--- |
-| Development | JavaScript · TypeScript · React · Node.js |
-| Cloud | AWS · Azure |
-| Data | PostgreSQL · SQL |
-| Engineering | REST APIs · Git · GitHub · Datadog |
+### My engineering toolkit
 
-### Currently Exploring
+<div align="center">
 
-- Software architecture & system design
-- AI agents, MCP & LLM integrations
-- Cloud-native applications
-- Developer experience & automation
+<img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,postgres,aws,azure,git,github,vscode&perline=10" alt="TypeScript, JavaScript, React, Node.js, PostgreSQL, AWS, Azure, Git, GitHub, VS Code" />
+
+</div>
+
+`REST APIs` · `SQL` · `Datadog` · `Observability` · `Cloud`
+
+### On my radar
+
+- **AI-native engineering** — agents, MCP, LLM integrations and practical automation.
+- **System design** — reliable services, architecture and the trade-offs behind them.
+- **Developer tooling** — reducing repetitive work and making complex systems easier to operate.
+
+### How I approach problems
+
+```text
+Observe → Understand → Isolate → Build → Verify → Improve
+```
+
+I value clear thinking, evidence over assumptions, and solutions that make life easier for the next engineer.
 
 ---
 
 <div align="center">
 
-<sub>Always a work in progress.</sub>
+<sub>Based in Istanbul · Always curious about how things work.</sub>
 
 </div>
